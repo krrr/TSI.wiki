@@ -1,0 +1,6 @@
+# Memo
+https://github.com/yuuhik/memo/blob/master/scheme.org
+https://github.com/justinethier/nugget/blob/master/90-min-scc/90-min-scc.pdf
+http://wasabiz.hatenablog.com/entry/20110815/1313400400
+
+
